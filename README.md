@@ -31,7 +31,6 @@ src="https://img.shields.io/twitter/follow/gnzlplcs?logo=twitter&style=for-the-b
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
 <b>Also familiar with (Frontend background):</b>
@@ -53,8 +52,6 @@ src="https://img.shields.io/twitter/follow/gnzlplcs?logo=twitter&style=for-the-b
 ### Socials
 
 <p align="left">
-<a href="https://www.github.com/gnzlplcs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" width="32" height="32" /></a>
 <a href="https://eternalmonday.substack.com/about" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/substack/FF6719" width="32" height="32" /></a>
-<a href="https://www.instagram.com/gnzlplcs/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a>
 <a href="https://www.linkedin.com/in/gnzlplcs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a>
 <a href="https://www.twitter.com/gnzlplcs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /></a></p>
