@@ -1,4 +1,4 @@
-Hi there! 📊 I'm Gonzalo Palacios
+Hi there! 📊 I'm Gonza
 =================================
 
 Learning Specialist | Data Analytics | Excel • Power BI • Python
@@ -13,12 +13,17 @@ I work as a Learning Specialist for a healthcare BPO account, training agents wh
 - 🧠  Currently deepening my Python skills (`pandas`, `NumPy`) for data manipulation and analysis
 - 🏅  Certified **Lean Six Sigma White Belt**
 - 🤝  Open to collaborating on Data Analytics projects
-- ⚡  Fun fact: I like so much Harry Potter and everything about it
+- ⚡  Fun fact: I'm a huge Harry Potter fan and love everything about it. I'm also big into fantasy and sci-fi (*LOTR*, *Dune*, *Silo*, *Murderbot Diaries*), as well as crime fiction like the *Millennium* series (Lisbeth Salander).
 
 <p>
-<a href="https://www.twitter.com/gnzlplcs" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitter/follow/gnzlplcs?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917"
-/></a></p>
+<a href="https://bsky.app/profile/gnzlplcs.bsky.social" target="_blank" rel="noreferrer"><img
+src="https://img.shields.io/badge/Bluesky-Follow%20%40gnzlplcs-0285FF?logo=bluesky&logoColor=white&style=for-the-badge&labelColor=1c1917"
+alt="Follow @gnzlplcs.bsky.social on Bluesky" /></a></p>
+
+### Featured Projects
+
+- 🐍 **[python-for-data-analysis](https://github.com/gnzlplcs/python-for-data-analysis)** — Hands-on notebooks documenting my journey through *Python for Data Analysis* (Wes McKinney) and Kaggle Learn exercises using `pandas` and `NumPy`.
+- 🌐 **[gnzlplcs.github.io](https://gnzlplcs.github.io/)** — My personal portfolio and resume showcasing my experience in training, reporting automation, and data analytics.
 
 ### Skills
 
@@ -33,9 +38,11 @@ src="https://img.shields.io/twitter/follow/gnzlplcs?logo=twitter&style=for-the-b
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
 </p>
 
-<b>Also familiar with (Frontend background):</b>
+<b>Also familiar with (Tools & Frontend background):</b>
 
 <p align="left">
+<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/git/F05032" width="30" height="30" alt="Git" /></a>
+<a href="https://jupyter.org/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/jupyter/F37626" width="30" height="30" alt="Jupyter" /></a>
 <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="30" height="30" alt="React" /></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="30" height="30" alt="Javascript" /></a>
 <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="30" height="30" alt="HTML5" /></a>
@@ -52,6 +59,7 @@ src="https://img.shields.io/twitter/follow/gnzlplcs?logo=twitter&style=for-the-b
 ### Socials
 
 <p align="left">
-<a href="https://eternalmonday.substack.com/about" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/substack/FF6719" width="32" height="32" /></a>
-<a href="https://www.linkedin.com/in/gnzlplcs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a>
-<a href="https://www.twitter.com/gnzlplcs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /></a></p>
+<a href="https://bsky.app/profile/gnzlplcs.bsky.social" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/bluesky/0285FF" width="32" height="32" alt="Bluesky" /></a>
+<a href="https://www.linkedin.com/in/gnzlplcs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" /></a>
+<a href="https://eternalmonday.substack.com/about" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/substack/FF6719" width="32" height="32" alt="Substack" /></a>
+</p>
